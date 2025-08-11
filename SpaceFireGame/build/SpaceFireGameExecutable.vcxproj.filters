@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="H:\CmakeGame\CMakeSpaceGame\SpaceFireGame\SpaceFireGame\src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="H:\CmakeGame\CMakeSpaceGame\SpaceFireGame\CmakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{A5A82A35-A422-3120-A876-98819295F1DE}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

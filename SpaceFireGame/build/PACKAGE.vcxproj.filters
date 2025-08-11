@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="H:\CmakeGame\CMakeSpaceGame\SpaceFireGame\build\CMakeFiles\0272284e9795de4697fd864e1c2300f0\PACKAGE_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{0D2176CE-3A4D-3F81-8EB7-08CE3FB53DE9}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
